@@ -4,8 +4,10 @@ Here The details for this project can be found.
 # Team Members:
 <table>
  <tr>
-   <td><img src = "https://user-images.githubusercontent.com/85815740/210090086-c466fc6a-fe34-4407-ac68-aea8bca64a1c.jpg" height="400px" width="400px"/></td>
-   <td><img src = height="400px" width="400px"/></td>
+   <td><img src = "https://user-images.githubusercontent.com/85815740/210090086-c466fc6a-fe34-4407-ac68-aea8bca64a1c.jpg" height="500px" width="400px"/></td>
+   <td>
+<img src="https://user-images.githubusercontent.com/85815740/210092410-1558502c-969d-4c03-8a68-b267a866c3d9.jpg"height="500px" width="400px"/>
+</td>
  </tr>
  <tr>
    <td>Abrar Hasan</td>
@@ -22,7 +24,7 @@ Here The details for this project can be found.
 </table>
 
 # Important Links
-* <a href="https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png">Schema Diagram</a>
+* <a href="https://user-images.githubusercontent.com/85815740/210074219-ed92ff40-c152-4e9e-b027-9f686415c441.JPG">Schema Diagram</a>
 
 
 
